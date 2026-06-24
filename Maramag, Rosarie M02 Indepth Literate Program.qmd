@@ -1,0 +1,74 @@
+---
+title: "M02-Introduction to Data Science in R-Reflection"
+author: "Rosarie Maramag"
+date: '6/23/2026'
+format: 
+  html: 
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    embed-resources: true
+editor: visual
+execute: 
+  freeze: auto
+---
+
+## Section 1: The Reproducibility Crisis and Literate Coding
+
+### Prompt: Summarize the video presentation about the reproducibility crisis (Step 1). Summarize the new things you learned in this module about reproducible data science and literate coding.
+
+The video presentation about the reproducibility crisis reveals a significant issue in modern scientific research where many published studies cannot be replicated by independent investigators. This problem often happens because of poor documentation, missing source data, or hidden code. 
+
+In this module, I learned that reproducible data science focuses on creating workflows where anyone can run the exact same analysis and achieve identical results. Literate coding is a major part of this solution because it combines normal narrative text with live executable code within a single document. This approach makes the entire analytical process transparent and easy for others to verify.
+
+---
+
+## Section 2: Personal Outlook on Reproducibility
+
+### Prompt: What do you think about the reproducible crisis in your field? How can Quarto help address the concerns you have about reproducibility in your line of work?
+
+In my field, data integrity is absolutely vital, so the reproducibility crisis is quite alarming because it weakens trust in research findings. When people cannot replicate results, it holds back collective progress. 
+
+Quarto helps address these concerns by merging data documentation and code into one unified document. Because the code runs directly inside the file to produce the output, it eliminates the risk of copy paste errors or mismatched figures. It provides a clear, auditable trail from the raw data to the final report.
+
+---
+
+## Section 3: Quarto Features and Daily Application
+
+### Prompt: Summarize the instructor's lectures in the previous module about Quarto that you found impressive. Do you see yourself using Quarto every day for your job or studies, such as taking notes in class or preparing a presentation? 
+
+The lectures demonstrating Quarto were impressive, especially seeing how easily it renders a single source file into multiple formats like interactive web pages, PDF documents, or slides. The ability to hide code blocks while displaying elegant output tables was another feature that stood out. 
+
+I can definitely see myself using Quarto on a regular basis for my studies. It is a fantastic tool for taking structured notes during class because I can mix text formulas with actual code examples, and it will be incredibly helpful for preparing clean project presentations.
+
+---
+
+## Section 4: The Tidyverse Ecosystem
+
+### Prompt: Summarize what you learned in this module about the Tidyverse ecosystem in R (Step 5). What can you do with R?
+
+The Tidyverse is a collection of powerful packages designed specifically for data science that share a common philosophy and structure. Learning about how these tools work together showed me how streamlined data analysis can be. 
+
+With R, you can accomplish almost any data task imaginable. You can import messy data from various formats, clean and transform columns efficiently, perform advanced statistical modeling, and create stunning visualizations to communicate complex insights clearly.
+
+---
+
+## Section 5: Additional R Packages for Career Growth
+
+### Prompt: Refer to the video introducing the top 20 packages. Among the various packages introduced, choose two packages beyond the Tidyverse ecosystem, base R, and Quarto that could enhance your job or career (Step 6). Tell me why you think so.
+
+Two packages from the video that could greatly benefit my career are Janitor and Shiny. 
+
+* **Janitor** is incredibly practical because it simplifies the tedious process of cleaning dirty data by instantly fixing messy column names and isolating duplicate records. 
+* **Shiny** is amazing because it allows users to build interactive web applications directly from R code. Creating interactive dashboards would allow me to share data tools with non technical colleagues easily.
+
+---
+
+## Section 6: The R vs Python Debate and Collaboration
+
+### Prompt: Refer to the debate on R vs. Python (Step 7). What is your take on this debate? In your response, consider how Quarto enables people using R and Python in the same team to still collaborate.
+
+The debate between R and Python often splits data professionals into opposing sides, but my take is that both languages possess unique strengths and shine in different areas. Choosing one over the other is often unnecessary. 
+
+Quarto completely shifts this dynamic by supporting both languages within the same project ecosystem. This capability allows teams to collaborate seamlessly because an R user and a Python user can contribute to the exact same document, combining the best tools from both worlds without friction.
